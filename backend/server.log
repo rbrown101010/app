@@ -1,0 +1,11 @@
+Installing dependencies...
+[0.05ms] ".env"
+bun install v1.2.19 (aad3abea)
+
+Checked 69 installs across 70 packages (no changes) [7.00ms]
+Starting server in dev mode with hot reload...
+$ bun run --hot src/index.ts
+[Vibecode Proxy] Initialized for project: 019b4421-0a1c-72be-ae72-c215e8c7a041
+✅ Environment variables validated successfully
+Started development server: http://localhost:3000
+[Vibecode Proxy] Loaded 13 proxied domains
